@@ -1,10 +1,1221 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Apex Digital Hub</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Apex Digital Hub — Pakistan's premier digital marketing agency. SEO, Google Ads, Meta Ads, Content Marketing & more. Drive real growth with data-backed strategies.">
+<meta name="keywords" content="digital marketing agency Pakistan, SEO services, Google Ads, Meta Ads, social media marketing, content marketing, email marketing">
+<meta name="author" content="Apex Digital Hub">
+<meta property="og:title" content="Apex Digital Hub | Digital Marketing Agency Pakistan">
+<meta property="og:description" content="Grow your business with expert SEO, Google Ads, Meta Ads, and Content Marketing services. Results-driven digital marketing agency in Pakistan.">
+<meta property="og:type" content="website">
+<title>Apex Digital Hub | Digital Marketing Agency Pakistan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  /* ===== RESET & BASE ===== */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body { font-family: 'Inter', sans-serif; color: #0A1628; background: #fff; line-height: 1.6; overflow-x: hidden; }
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; }
+
+  /* ===== TOKENS ===== */
+  :root {
+    --navy: #0A1628;
+    --blue: #1E6FFF;
+    --blue-dark: #1558CC;
+    --sky: #4DA3FF;
+    --sky-light: #E8F1FF;
+    --white: #FFFFFF;
+    --grey-bg: #F4F8FF;
+    --grey-text: #5A6A85;
+    --border: #D6E4FF;
+    --shadow: 0 4px 24px rgba(30,111,255,0.10);
+    --shadow-lg: 0 12px 48px rgba(30,111,255,0.16);
+    --radius: 14px;
+    --radius-lg: 24px;
+  }
+
+  /* ===== TYPOGRAPHY ===== */
+  h1 { font-size: clamp(2.2rem, 5vw, 3.8rem); font-weight: 900; line-height: 1.08; letter-spacing: -0.02em; }
+  h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 800; line-height: 1.15; letter-spacing: -0.015em; }
+  h3 { font-size: 1.25rem; font-weight: 700; line-height: 1.3; }
+  p { color: var(--grey-text); line-height: 1.75; }
+
+  /* ===== UTILITY ===== */
+  .container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+  .section { padding: 88px 0; }
+  .section--grey { background: var(--grey-bg); }
+  .section--navy { background: var(--navy); }
+  .eyebrow { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--blue); margin-bottom: 12px; display: block; }
+  .section-header { max-width: 620px; margin-bottom: 56px; }
+  .section-header.centered { margin-left: auto; margin-right: auto; text-align: center; }
+  .tag { display: inline-block; background: var(--sky-light); color: var(--blue); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; margin-bottom: 16px; }
+
+  /* ===== BUTTONS ===== */
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 28px; border-radius: 10px; font-size: 0.95rem; font-weight: 700; cursor: pointer; transition: all 0.22s ease; border: 2px solid transparent; white-space: nowrap; }
+  .btn-primary { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .btn-primary:hover { background: var(--blue-dark); border-color: var(--blue-dark); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(30,111,255,0.35); }
+  .btn-outline { background: transparent; color: var(--blue); border-color: var(--blue); }
+  .btn-outline:hover { background: var(--sky-light); transform: translateY(-2px); }
+  .btn-white { background: #fff; color: var(--blue); border-color: #fff; }
+  .btn-white:hover { background: var(--sky-light); transform: translateY(-2px); }
+  .btn-lg { padding: 18px 36px; font-size: 1.05rem; border-radius: 12px; }
+  .btn svg { width: 18px; height: 18px; flex-shrink: 0; }
+
+  /* ===== NAV ===== */
+  #navbar { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(10,22,40,0.96); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,0.06); transition: all 0.3s; }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo { font-size: 1.35rem; font-weight: 900; color: #fff; letter-spacing: -0.02em; }
+  .logo span { color: var(--sky); }
+  .nav-links { display: flex; gap: 4px; align-items: center; }
+  .nav-links a { color: rgba(255,255,255,0.75); font-size: 0.9rem; font-weight: 500; padding: 8px 14px; border-radius: 8px; transition: all 0.2s; }
+  .nav-links a:hover, .nav-links a.active { color: #fff; background: rgba(255,255,255,0.08); }
+  .nav-cta { margin-left: 12px; padding: 10px 22px; font-size: 0.88rem; }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 8px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: #fff; border-radius: 2px; transition: all 0.3s; }
+  .mobile-menu { display: none; background: var(--navy); border-top: 1px solid rgba(255,255,255,0.08); padding: 16px 0 24px; }
+  .mobile-menu a { display: block; color: rgba(255,255,255,0.8); padding: 12px 24px; font-size: 0.95rem; font-weight: 500; }
+  .mobile-menu a:hover { color: #fff; background: rgba(255,255,255,0.05); }
+  .mobile-menu .btn { margin: 16px 24px 0; width: calc(100% - 48px); justify-content: center; }
+
+  /* ===== HERO ===== */
+  #home { min-height: 100vh; background: var(--navy); display: flex; align-items: center; position: relative; overflow: hidden; padding-top: 68px; }
+  .hero-slash { position: absolute; right: -80px; top: -80px; width: 680px; height: 680px; background: linear-gradient(135deg, rgba(30,111,255,0.18) 0%, rgba(77,163,255,0.06) 60%, transparent 100%); border-radius: 50%; pointer-events: none; }
+  .hero-slash-2 { position: absolute; left: -120px; bottom: -120px; width: 520px; height: 520px; background: linear-gradient(135deg, rgba(30,111,255,0.10) 0%, transparent 70%); border-radius: 50%; pointer-events: none; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; padding: 80px 0; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(30,111,255,0.15); border: 1px solid rgba(30,111,255,0.3); color: var(--sky); padding: 6px 16px; border-radius: 100px; font-size: 0.8rem; font-weight: 600; margin-bottom: 24px; }
+  .hero-badge-dot { width: 7px; height: 7px; background: var(--sky); border-radius: 50%; animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
+  .hero h1 { color: #fff; margin-bottom: 24px; }
+  .hero h1 .accent { color: var(--sky); }
+  .hero-desc { color: rgba(255,255,255,0.65); font-size: 1.1rem; max-width: 520px; margin-bottom: 40px; line-height: 1.8; }
+  .hero-btns { display: flex; gap: 16px; flex-wrap: wrap; }
+  .hero-stats { display: flex; gap: 36px; margin-top: 52px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.10); }
+  .stat-num { font-size: 2.2rem; font-weight: 900; color: #fff; line-height: 1; }
+  .stat-label { font-size: 0.82rem; color: rgba(255,255,255,0.5); margin-top: 4px; font-weight: 500; }
+  .hero-visual { position: relative; }
+  .hero-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-lg); padding: 32px; backdrop-filter: blur(8px); }
+  .hero-card-header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  .hch-icon { width: 44px; height: 44px; background: var(--blue); border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+  .hch-icon svg { width: 22px; height: 22px; color: #fff; }
+  .hch-text .label { color: rgba(255,255,255,0.5); font-size: 0.78rem; }
+  .hch-text .value { color: #fff; font-weight: 700; font-size: 1.05rem; }
+  .metric-row { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .metric-row:last-child { border-bottom: none; }
+  .metric-name { color: rgba(255,255,255,0.65); font-size: 0.88rem; }
+  .metric-val { color: #fff; font-weight: 700; font-size: 0.95rem; }
+  .metric-badge { background: rgba(34,197,94,0.15); color: #4ade80; font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 100px; }
+  .metric-badge.red { background: rgba(239,68,68,0.15); color: #f87171; }
+  .floating-pill { position: absolute; background: #fff; border-radius: 12px; padding: 10px 16px; box-shadow: var(--shadow-lg); display: flex; align-items: center; gap: 8px; font-size: 0.82rem; font-weight: 600; color: var(--navy); }
+  .floating-pill-1 { top: -20px; right: 20px; animation: float1 3s ease-in-out infinite; }
+  .floating-pill-2 { bottom: -16px; left: 10px; animation: float2 3.5s ease-in-out infinite; }
+  .pill-dot { width: 8px; height: 8px; border-radius: 50%; }
+  .pill-dot.green { background: #22c55e; }
+  .pill-dot.orange { background: #f97316; }
+  @keyframes float1 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  @keyframes float2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
+
+  /* ===== ABOUT ===== */
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+  .about-visual { position: relative; }
+  .about-img-wrap { border-radius: var(--radius-lg); overflow: hidden; background: linear-gradient(135deg, var(--sky-light) 0%, var(--border) 100%); aspect-ratio: 4/3; display: flex; align-items: center; justify-content: center; }
+  .about-img-icon { width: 120px; height: 120px; opacity: 0.25; }
+  .about-badge { position: absolute; bottom: -20px; right: -20px; background: var(--blue); color: #fff; border-radius: var(--radius); padding: 20px 24px; box-shadow: var(--shadow-lg); }
+  .about-badge-num { font-size: 2.4rem; font-weight: 900; line-height: 1; }
+  .about-badge-label { font-size: 0.78rem; opacity: 0.8; margin-top: 2px; }
+  .about-content h2 { margin-bottom: 20px; }
+  .about-content p { margin-bottom: 16px; }
+  .about-list { list-style: none; margin: 24px 0 36px; }
+  .about-list li { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.95rem; color: var(--grey-text); font-weight: 500; }
+  .about-list li:last-child { border-bottom: none; }
+  .check-icon { width: 22px; height: 22px; background: var(--sky-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+  .check-icon svg { width: 12px; height: 12px; color: var(--blue); }
+
+  /* ===== WHY CHOOSE US ===== */
+  .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .why-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; transition: all 0.25s; }
+  .why-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--sky); }
+  .why-icon { width: 52px; height: 52px; background: var(--sky-light); border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+  .why-icon svg { width: 26px; height: 26px; color: var(--blue); }
+  .why-card h3 { color: var(--navy); margin-bottom: 10px; }
+  .why-card p { font-size: 0.92rem; }
+
+  /* ===== SERVICES ===== */
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .service-card { border-radius: var(--radius); overflow: hidden; background: #fff; border: 1px solid var(--border); transition: all 0.25s; }
+  .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--sky); }
+  .service-card-top { background: linear-gradient(135deg, var(--navy) 0%, #0d2040 100%); padding: 28px 28px 20px; position: relative; overflow: hidden; }
+  .service-card-top::after { content: ''; position: absolute; right: -30px; top: -30px; width: 100px; height: 100px; background: rgba(30,111,255,0.2); border-radius: 50%; }
+  .sc-icon { width: 48px; height: 48px; background: rgba(30,111,255,0.2); border-radius: 10px; display: flex; align-items: center; justify-content: center; margin-bottom: 16px; }
+  .sc-icon svg { width: 24px; height: 24px; color: var(--sky); }
+  .service-card-top h3 { color: #fff; font-size: 1.1rem; }
+  .service-card-body { padding: 24px 28px 28px; }
+  .service-card-body p { font-size: 0.9rem; margin-bottom: 16px; }
+  .service-sub-list { list-style: none; }
+  .service-sub-list li { font-size: 0.85rem; color: var(--grey-text); padding: 5px 0; display: flex; align-items: center; gap: 8px; }
+  .service-sub-list li::before { content: ''; display: block; width: 6px; height: 6px; background: var(--blue); border-radius: 50%; flex-shrink: 0; }
+
+  /* ===== TESTIMONIALS ===== */
+  .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .testimonial-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; transition: all 0.25s; }
+  .testimonial-card:hover { box-shadow: var(--shadow-lg); border-color: var(--sky); }
+  .stars { display: flex; gap: 3px; margin-bottom: 18px; }
+  .star { width: 16px; height: 16px; color: #FBBF24; }
+  .testimonial-text { font-size: 0.93rem; color: var(--grey-text); margin-bottom: 24px; line-height: 1.8; font-style: italic; }
+  .testimonial-author { display: flex; align-items: center; gap: 14px; }
+  .author-avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--sky)); display: flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; font-size: 1rem; flex-shrink: 0; }
+  .author-name { font-weight: 700; font-size: 0.92rem; color: var(--navy); }
+  .author-role { font-size: 0.8rem; color: var(--grey-text); }
+
+  /* ===== CTA STRIP ===== */
+  .cta-strip { background: linear-gradient(135deg, var(--blue) 0%, #0d4bc7 100%); border-radius: var(--radius-lg); padding: 64px 60px; display: flex; align-items: center; justify-content: space-between; gap: 40px; position: relative; overflow: hidden; }
+  .cta-strip::before { content: ''; position: absolute; right: -60px; top: -60px; width: 300px; height: 300px; background: rgba(255,255,255,0.08); border-radius: 50%; }
+  .cta-strip-text h2 { color: #fff; margin-bottom: 12px; }
+  .cta-strip-text p { color: rgba(255,255,255,0.75); font-size: 1.05rem; max-width: 480px; }
+  .cta-strip-btns { display: flex; gap: 14px; flex-shrink: 0; flex-wrap: wrap; }
+
+  /* ===== CONTACT ===== */
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; }
+  .contact-info h2 { margin-bottom: 16px; }
+  .contact-info > p { margin-bottom: 36px; }
+  .contact-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 28px; }
+  .ci-icon { width: 48px; height: 48px; background: var(--sky-light); border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .ci-icon svg { width: 22px; height: 22px; color: var(--blue); }
+  .ci-label { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--blue); margin-bottom: 4px; }
+  .ci-value { font-weight: 600; color: var(--navy); font-size: 0.95rem; }
+  .ci-value a:hover { color: var(--blue); }
+  .contact-form { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 40px; box-shadow: var(--shadow); }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .form-group { margin-bottom: 20px; }
+  .form-group label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--navy); margin-bottom: 7px; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 13px 16px; border: 1.5px solid var(--border); border-radius: 9px; font-size: 0.92rem; color: var(--navy); font-family: inherit; background: var(--grey-bg); transition: border-color 0.2s; outline: none; resize: vertical; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--blue); background: #fff; box-shadow: 0 0 0 3px rgba(30,111,255,0.08); }
+  .form-group textarea { height: 110px; }
+  .form-submit { width: 100%; justify-content: center; }
+
+  /* ===== ABOUT PAGE ===== */
+  .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .team-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; transition: all 0.25s; text-align: center; }
+  .team-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+  .team-avatar { height: 180px; background: linear-gradient(135deg, var(--sky-light), var(--border)); display: flex; align-items: center; justify-content: center; }
+  .team-avatar-text { width: 72px; height: 72px; border-radius: 50%; background: linear-gradient(135deg, var(--blue), var(--sky)); display: flex; align-items: center; justify-content: center; font-weight: 900; font-size: 1.6rem; color: #fff; }
+  .team-info { padding: 20px; }
+  .team-info h3 { color: var(--navy); margin-bottom: 4px; }
+  .team-info p { font-size: 0.85rem; color: var(--blue); font-weight: 600; margin: 0; }
+  .values-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .value-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; display: flex; gap: 20px; transition: all 0.25s; }
+  .value-card:hover { box-shadow: var(--shadow); border-color: var(--sky); }
+  .value-num { font-size: 2.5rem; font-weight: 900; color: var(--border); line-height: 1; flex-shrink: 0; }
+  .value-card h3 { color: var(--navy); margin-bottom: 8px; }
+  .value-card p { font-size: 0.9rem; margin: 0; }
+  .mission-strip { background: linear-gradient(135deg, var(--navy) 0%, #0d2040 100%); border-radius: var(--radius-lg); padding: 56px 60px; position: relative; overflow: hidden; }
+  .mission-strip::before { content: ''; position: absolute; right: -80px; bottom: -80px; width: 360px; height: 360px; background: rgba(30,111,255,0.12); border-radius: 50%; }
+  .mission-strip h2 { color: #fff; margin-bottom: 16px; max-width: 640px; }
+  .mission-strip p { color: rgba(255,255,255,0.65); max-width: 580px; font-size: 1.05rem; margin: 0; }
+
+  /* ===== SERVICES PAGE EXTENDED ===== */
+  .services-hero { background: linear-gradient(135deg, var(--navy) 0%, #0d2040 100%); padding: 140px 0 80px; }
+  .services-hero h1 { color: #fff; margin-bottom: 16px; }
+  .services-hero p { color: rgba(255,255,255,0.65); font-size: 1.1rem; max-width: 560px; }
+  .service-detail { padding: 80px 0; border-bottom: 1px solid var(--border); }
+  .service-detail:last-child { border-bottom: none; }
+  .service-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; }
+  .service-detail-grid.reverse { direction: rtl; }
+  .service-detail-grid.reverse > * { direction: ltr; }
+  .sd-icon-wrap { width: 80px; height: 80px; background: linear-gradient(135deg, var(--blue), var(--sky)); border-radius: 20px; display: flex; align-items: center; justify-content: center; margin-bottom: 24px; box-shadow: 0 12px 36px rgba(30,111,255,0.3); }
+  .sd-icon-wrap svg { width: 40px; height: 40px; color: #fff; }
+  .sd-content h2 { margin-bottom: 16px; }
+  .sd-content > p { margin-bottom: 24px; }
+  .sd-features { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 32px; }
+  .sd-features li { font-size: 0.88rem; color: var(--grey-text); display: flex; align-items: center; gap: 8px; font-weight: 500; }
+  .sd-features li::before { content: ''; display: block; width: 7px; height: 7px; background: var(--blue); border-radius: 50%; flex-shrink: 0; }
+  .sd-visual { background: linear-gradient(135deg, var(--sky-light) 0%, var(--border) 100%); border-radius: var(--radius-lg); aspect-ratio: 1.2; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .sd-visual-icon { width: 100px; height: 100px; opacity: 0.2; }
+  .pricing-strip { background: var(--grey-bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 48px; text-align: center; margin-top: 24px; }
+  .pricing-strip h3 { color: var(--navy); margin-bottom: 12px; font-size: 1.6rem; }
+  .pricing-strip p { max-width: 480px; margin: 0 auto 28px; }
+
+  /* ===== CONTACT PAGE ===== */
+  .contact-hero { background: linear-gradient(135deg, var(--navy) 0%, #0d2040 100%); padding: 140px 0 80px; }
+  .contact-hero h1 { color: #fff; margin-bottom: 16px; }
+  .contact-hero p { color: rgba(255,255,255,0.65); font-size: 1.1rem; max-width: 560px; }
+  .faq-list { max-width: 720px; margin: 0 auto; }
+  .faq-item { border-bottom: 1px solid var(--border); }
+  .faq-q { padding: 22px 0; font-weight: 700; color: var(--navy); cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+  .faq-q svg { width: 20px; height: 20px; color: var(--blue); flex-shrink: 0; transition: transform 0.2s; }
+  .faq-a { padding: 0 0 20px; color: var(--grey-text); font-size: 0.93rem; line-height: 1.75; display: none; }
+  .faq-item.open .faq-a { display: block; }
+  .faq-item.open .faq-q svg { transform: rotate(45deg); }
+
+  /* ===== FOOTER ===== */
+  footer { background: var(--navy); padding: 64px 0 0; }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+  .footer-brand .logo { font-size: 1.3rem; margin-bottom: 16px; display: block; }
+  .footer-brand p { color: rgba(255,255,255,0.5); font-size: 0.88rem; line-height: 1.75; max-width: 280px; }
+  .footer-col h4 { color: #fff; font-size: 0.88rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px; }
+  .footer-col a { display: block; color: rgba(255,255,255,0.5); font-size: 0.88rem; padding: 5px 0; transition: color 0.2s; }
+  .footer-col a:hover { color: var(--sky); }
+  .footer-bottom { display: flex; justify-content: space-between; align-items: center; padding: 24px 0; }
+  .footer-bottom p { color: rgba(255,255,255,0.35); font-size: 0.82rem; }
+  .social-links { display: flex; gap: 10px; }
+  .social-link { width: 36px; height: 36px; background: rgba(255,255,255,0.07); border-radius: 8px; display: flex; align-items: center; justify-content: center; transition: all 0.2s; }
+  .social-link:hover { background: var(--blue); }
+  .social-link svg { width: 16px; height: 16px; color: rgba(255,255,255,0.65); }
+  .social-link:hover svg { color: #fff; }
+
+  /* ===== WHATSAPP BUTTON ===== */
+  .whatsapp-fab { position: fixed; bottom: 28px; right: 28px; z-index: 999; width: 58px; height: 58px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 28px rgba(37,211,102,0.4); transition: all 0.25s; cursor: pointer; }
+  .whatsapp-fab:hover { transform: scale(1.1); box-shadow: 0 10px 36px rgba(37,211,102,0.5); }
+  .whatsapp-fab svg { width: 30px; height: 30px; color: #fff; }
+  .whatsapp-tooltip { position: absolute; right: 70px; background: var(--navy); color: #fff; padding: 8px 14px; border-radius: 8px; font-size: 0.82rem; font-weight: 600; white-space: nowrap; opacity: 0; transform: translateX(8px); transition: all 0.2s; pointer-events: none; }
+  .whatsapp-fab:hover .whatsapp-tooltip { opacity: 1; transform: translateX(0); }
+
+  /* ===== PAGE SYSTEM ===== */
+  .page { display: none; }
+  .page.active { display: block; }
+
+  /* ===== BREADCRUMB / PAGE HERO ===== */
+  .page-hero { background: linear-gradient(135deg, var(--navy) 0%, #0d2040 100%); padding: 140px 0 72px; }
+  .page-hero h1 { color: #fff; margin-bottom: 12px; }
+  .page-hero .sub { color: rgba(255,255,255,0.6); font-size: 1.05rem; }
+  .breadcrumb { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: rgba(255,255,255,0.45); margin-bottom: 16px; }
+  .breadcrumb a { color: var(--sky); }
+  .breadcrumb svg { width: 12px; height: 12px; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 1024px) {
+    .hero-grid { gap: 40px; }
+    .hero-visual { display: none; }
+    .hero-grid { grid-template-columns: 1fr; }
+    .services-grid, .why-grid, .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+    .team-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  }
+  @media (max-width: 768px) {
+    .section { padding: 64px 0; }
+    .nav-links, .nav-cta { display: none; }
+    .hamburger { display: flex; }
+    .mobile-menu.open { display: block; }
+    .hero-grid { padding: 60px 0; }
+    .about-grid { grid-template-columns: 1fr; }
+    .services-grid, .why-grid, .testimonials-grid { grid-template-columns: 1fr; }
+    .team-grid { grid-template-columns: 1fr 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .cta-strip { flex-direction: column; padding: 44px 32px; }
+    .cta-strip-text p { max-width: 100%; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .service-detail-grid { grid-template-columns: 1fr; }
+    .service-detail-grid.reverse { direction: ltr; }
+    .hero-stats { gap: 24px; flex-wrap: wrap; }
+    .values-grid { grid-template-columns: 1fr; }
+    .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+    .about-badge { right: 0; }
+  }
+  @media (max-width: 480px) {
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.6rem; }
+    .hero-btns { flex-direction: column; }
+    .hero-btns .btn { justify-content: center; }
+    .cta-strip-btns { flex-direction: column; width: 100%; }
+    .cta-strip-btns .btn { justify-content: center; }
+    .team-grid { grid-template-columns: 1fr; }
+    .sd-features { grid-template-columns: 1fr; }
+  }
+</style>
 </head>
 <body>
-    <h1>Welcome to Apex Digital Hub</h1>
-    <p>Your website is now live on GitHub Pages.</p>
+
+<!-- ============================== NAVBAR ============================== -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="logo" onclick="showPage('home')" aria-label="Apex Digital Hub Home">Apex Digital<span>Hub</span></a>
+      <div class="nav-links">
+        <a href="#" onclick="showPage('home')" class="active" id="nav-home">Home</a>
+        <a href="#" onclick="showPage('about')" id="nav-about">About Us</a>
+        <a href="#" onclick="showPage('services')" id="nav-services">Services</a>
+        <a href="#" onclick="showPage('contact')" id="nav-contact">Contact</a>
+        <a href="#" onclick="showPage('contact')" class="btn btn-primary nav-cta">Get Free Consultation</a>
+      </div>
+      <div class="hamburger" id="hamburger" onclick="toggleMobile()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#" onclick="showPage('home');toggleMobile()">Home</a>
+    <a href="#" onclick="showPage('about');toggleMobile()">About Us</a>
+    <a href="#" onclick="showPage('services');toggleMobile()">Services</a>
+    <a href="#" onclick="showPage('contact');toggleMobile()">Contact</a>
+    <a href="#" onclick="showPage('contact');toggleMobile()" class="btn btn-primary">Get Free Consultation</a>
+  </div>
+</nav>
+
+<!-- ============================== HOME PAGE ============================== -->
+<div class="page active" id="page-home">
+
+  <!-- Hero -->
+  <section id="home" aria-labelledby="hero-heading">
+    <div class="hero-slash" aria-hidden="true"></div>
+    <div class="hero-slash-2" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero">
+          <div class="hero-badge" role="status">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            Pakistan's #1 Digital Growth Agency
+          </div>
+          <h1 id="hero-heading">Grow Your Business with <span class="accent">Smarter Digital</span> Marketing</h1>
+          <p class="hero-desc">We craft data-driven digital marketing strategies that generate real leads, boost revenue, and build lasting brand authority for businesses across Pakistan and beyond.</p>
+          <div class="hero-btns">
+            <a href="#" onclick="showPage('contact')" class="btn btn-primary btn-lg">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              Start Growing Today
+            </a>
+            <a href="#" onclick="showPage('services')" class="btn btn-outline btn-lg" style="color:#fff;border-color:rgba(255,255,255,0.25);">
+              Explore Services
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div><div class="stat-num">200+</div><div class="stat-label">Clients Served</div></div>
+            <div><div class="stat-num">98%</div><div class="stat-label">Client Retention</div></div>
+            <div><div class="stat-num">5x</div><div class="stat-label">Avg. ROI Delivered</div></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="floating-pill floating-pill-1">
+            <span class="pill-dot green"></span> Campaign Live
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <div class="hch-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              </div>
+              <div class="hch-text"><div class="label">Marketing Dashboard</div><div class="value">Performance Overview</div></div>
+            </div>
+            <div class="metric-row">
+              <span class="metric-name">Organic Traffic</span>
+              <span class="metric-val">+184%</span>
+              <span class="metric-badge">↑ 12.4%</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-name">Google Ads ROAS</span>
+              <span class="metric-val">6.2x</span>
+              <span class="metric-badge">↑ 8.1%</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-name">Lead Cost (CPL)</span>
+              <span class="metric-val">PKR 480</span>
+              <span class="metric-badge">↓ 22%</span>
+            </div>
+            <div class="metric-row">
+              <span class="metric-name">Conversion Rate</span>
+              <span class="metric-val">4.8%</span>
+              <span class="metric-badge">↑ 3.2%</span>
+            </div>
+          </div>
+          <div class="floating-pill floating-pill-2">
+            <span class="pill-dot orange"></span> 38 New Leads Today
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Agency (Home) -->
+  <section class="section" aria-labelledby="about-heading-home">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-wrap">
+            <svg class="about-img-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1E6FFF" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><polyline points="8 21 12 17 16 21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <div class="about-badge">
+            <div class="about-badge-num">7+</div>
+            <div class="about-badge-label">Years of Excellence</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="eyebrow">About Apex Digital Hub</span>
+          <h2 id="about-heading-home">Your Trusted Partner for Digital Growth</h2>
+          <p>Apex Digital Hub is a results-driven digital marketing agency based in Pakistan. We help businesses of all sizes — from startups to established enterprises — achieve measurable online growth through strategic, data-backed marketing solutions.</p>
+          <p>Our expert team combines creativity with analytics to deliver campaigns that don't just look great — they convert. We're not just a vendor; we're your dedicated growth partner.</p>
+          <ul class="about-list">
+            <li><span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Certified Google & Meta Ads Partners</li>
+            <li><span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Transparent monthly reporting & analytics</li>
+            <li><span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Dedicated account manager for every client</li>
+            <li><span class="check-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>ROI-focused strategies tailored to your industry</li>
+          </ul>
+          <a href="#" onclick="showPage('about')" class="btn btn-primary">Learn More About Us
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section section--grey" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Why Choose Us</span>
+        <h2 id="why-heading">What Makes Apex Digital Hub Different</h2>
+        <p>We combine strategic thinking, creative execution, and transparent reporting to deliver real, measurable results for every client.</p>
+      </div>
+      <div class="why-grid">
+        <article class="why-card">
+          <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+          <h3>Data-Driven Strategy</h3>
+          <p>Every decision we make is grounded in real data and analytics. We track, measure, and optimize every campaign metric to ensure maximum return on your marketing investment.</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+          <h3>Expert Team</h3>
+          <p>Our team of certified specialists in SEO, PPC, content, and social media brings years of hands-on experience across diverse industries and market segments.</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+          <h3>Fast Turnaround</h3>
+          <p>We work efficiently without compromising quality. From strategy to execution, we move with the speed your business needs to stay ahead of the competition.</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+          <h3>Proven ROI</h3>
+          <p>Our clients see an average 5x return on their marketing spend. We set clear KPIs upfront and hold ourselves accountable to delivering measurable business outcomes.</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+          <h3>Transparent Reporting</h3>
+          <p>No black-box reporting. You get detailed monthly reports showing exactly how your campaigns perform, what we're doing, and where your budget is going.</p>
+        </article>
+        <article class="why-card">
+          <div class="why-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Long-Term Partnership</h3>
+          <p>We invest in your success for the long haul. Our 98% client retention rate speaks to the trust, consistency, and value we bring to every business relationship.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section class="section" aria-labelledby="services-heading-home">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Our Services</span>
+        <h2 id="services-heading-home">Full-Stack Digital Marketing Solutions</h2>
+        <p>From search visibility to paid advertising and content — we offer everything you need to dominate your market online.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-card-top">
+            <div class="sc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+            <h3>Search Engine Optimization</h3>
+          </div>
+          <div class="service-card-body">
+            <p>Rank higher on Google and drive consistent organic traffic with our comprehensive On-Page, Off-Page, and Technical SEO services.</p>
+            <ul class="service-sub-list">
+              <li>On-Page SEO</li><li>Off-Page SEO</li><li>Technical SEO</li><li>Local SEO</li>
+            </ul>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-card-top">
+            <div class="sc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+            <h3>Meta Ads</h3>
+          </div>
+          <div class="service-card-body">
+            <p>Reach your ideal customers on Facebook and Instagram with highly targeted, conversion-optimized Meta ad campaigns that deliver real leads.</p>
+            <ul class="service-sub-list">
+              <li>Campaign Strategy</li><li>Creative Design</li><li>A/B Testing</li><li>Retargeting</li>
+            </ul>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-card-top">
+            <div class="sc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M12 8v4l3 3"/></svg></div>
+            <h3>Google Ads</h3>
+          </div>
+          <div class="service-card-body">
+            <p>Drive high-intent traffic with expertly managed Google Search, Display, and Shopping campaigns built for maximum ROAS.</p>
+            <ul class="service-sub-list">
+              <li>Search Ads</li><li>Display Ads</li><li>Shopping Ads</li><li>Remarketing</li>
+            </ul>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-card-top">
+            <div class="sc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+            <h3>Content Marketing</h3>
+          </div>
+          <div class="service-card-body">
+            <p>Build authority and nurture leads with strategic content — blogs, videos, infographics, and more that attract and engage your target audience.</p>
+            <ul class="service-sub-list">
+              <li>Blog Writing</li><li>Video Scripts</li><li>Infographics</li><li>Content Strategy</li>
+            </ul>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-card-top">
+            <div class="sc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <h3>Paid Advertising</h3>
+          </div>
+          <div class="service-card-body">
+            <p>Scale faster with multi-channel paid advertising across Google, Meta, YouTube, TikTok, and more — managed by certified experts.</p>
+            <ul class="service-sub-list">
+              <li>Multi-Channel Ads</li><li>Budget Optimization</li><li>Conversion Tracking</li><li>Performance Reports</li>
+            </ul>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-card-top">
+            <div class="sc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <h3>Email Marketing</h3>
+          </div>
+          <div class="service-card-body">
+            <p>Turn subscribers into loyal customers with automated, personalized email campaigns that nurture leads and drive repeat business.</p>
+            <ul class="service-sub-list">
+              <li>Email Automation</li><li>Drip Campaigns</li><li>List Segmentation</li><li>Analytics & Reporting</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <div style="text-align:center;margin-top:44px;">
+        <a href="#" onclick="showPage('services')" class="btn btn-primary btn-lg">View All Services
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section--grey" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Client Testimonials</span>
+        <h2 id="testimonials-heading">What Our Clients Say About Us</h2>
+        <p>Real results, real businesses. Here's how Apex Digital Hub has helped clients grow their online presence and revenue.</p>
+      </div>
+      <div class="testimonials-grid">
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Apex Digital Hub transformed our online presence completely. Our organic traffic grew by 240% in just 6 months, and our leads have tripled. Best marketing investment we've ever made."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AK</div>
+            <div><div class="author-name">Ahmed Khan</div><div class="author-role">CEO, Khan Enterprises</div></div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Their Meta Ads team is phenomenal. We were getting very few leads from social media before. Now we're getting 50+ qualified leads per week at a fraction of the cost."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SR</div>
+            <div><div class="author-name">Sara Raza</div><div class="author-role">Founder, StyleHive PK</div></div>
+          </div>
+        </article>
+        <article class="testimonial-card">
+          <div class="stars" aria-label="5 out of 5 stars">
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg class="star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <p class="testimonial-text">"Professional, responsive, and genuinely invested in our success. The Google Ads campaigns they built for us deliver a consistent 7x ROAS. I highly recommend their team."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">OM</div>
+            <div><div class="author-name">Omar Malik</div><div class="author-role">MD, TechServe Solutions</div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Strip -->
+  <section class="section" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="cta-strip">
+        <div class="cta-strip-text">
+          <h2 id="cta-heading">Ready to Scale Your Business Online?</h2>
+          <p>Get a free, no-obligation digital marketing audit and discover exactly how we can grow your revenue.</p>
+        </div>
+        <div class="cta-strip-btns">
+          <a href="#" onclick="showPage('contact')" class="btn btn-white btn-lg">Get Free Consultation
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="https://wa.me/923700746147" target="_blank" rel="noopener" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,0.4);color:#fff;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.99.574 3.847 1.564 5.418L2 22l4.682-1.537A9.954 9.954 0 0 0 12 22c5.522 0 10-4.477 10-10S17.522 2 12 2z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== ABOUT PAGE ============================== -->
+<div class="page" id="page-about">
+  <div class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="#" onclick="showPage('home')">Home</a>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        About Us
+      </nav>
+      <h1>About Apex Digital Hub</h1>
+      <p class="sub">Pakistan's trusted digital marketing partner — driving measurable growth since 2017.</p>
+    </div>
+  </div>
+
+  <!-- Mission -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content">
+          <span class="eyebrow">Our Story</span>
+          <h2>Built on Results, Driven by Purpose</h2>
+          <p>Founded with a simple but powerful mission — to make world-class digital marketing accessible to businesses of every size — Apex Digital Hub has grown from a two-person startup into a full-service agency trusted by over 200 clients across Pakistan and internationally.</p>
+          <p>We believe that great marketing isn't about spending more; it's about spending smarter. Every strategy we build is custom-tailored to your business goals, audience, and budget. We measure success by your success: more leads, more revenue, more growth.</p>
+          <p>Our team of 25+ specialists brings expertise in SEO, paid advertising, content, email automation, and analytics — working in harmony to deliver integrated campaigns that generate consistent, sustainable results.</p>
+          <div style="margin-top:36px;display:flex;gap:16px;flex-wrap:wrap;">
+            <a href="#" onclick="showPage('contact')" class="btn btn-primary">Work With Us</a>
+            <a href="#" onclick="showPage('services')" class="btn btn-outline">Our Services</a>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-img-wrap" style="aspect-ratio:1;">
+            <svg class="about-img-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1E6FFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <div class="about-badge"><div class="about-badge-num">200+</div><div class="about-badge-label">Happy Clients</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="section section--grey">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:28px;" class="stats-row">
+        <div style="text-align:center;padding:36px 24px;background:#fff;border:1px solid var(--border);border-radius:var(--radius);">
+          <div style="font-size:2.8rem;font-weight:900;color:var(--blue);line-height:1;">200+</div>
+          <div style="color:var(--grey-text);font-size:0.9rem;margin-top:8px;font-weight:500;">Clients Served</div>
+        </div>
+        <div style="text-align:center;padding:36px 24px;background:#fff;border:1px solid var(--border);border-radius:var(--radius);">
+          <div style="font-size:2.8rem;font-weight:900;color:var(--blue);line-height:1;">7+</div>
+          <div style="color:var(--grey-text);font-size:0.9rem;margin-top:8px;font-weight:500;">Years Experience</div>
+        </div>
+        <div style="text-align:center;padding:36px 24px;background:#fff;border:1px solid var(--border);border-radius:var(--radius);">
+          <div style="font-size:2.8rem;font-weight:900;color:var(--blue);line-height:1;">98%</div>
+          <div style="color:var(--grey-text);font-size:0.9rem;margin-top:8px;font-weight:500;">Client Retention</div>
+        </div>
+        <div style="text-align:center;padding:36px 24px;background:#fff;border:1px solid var(--border);border-radius:var(--radius);">
+          <div style="font-size:2.8rem;font-weight:900;color:var(--blue);line-height:1;">5x</div>
+          <div style="color:var(--grey-text);font-size:0.9rem;margin-top:8px;font-weight:500;">Average ROI</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">Our Values</span>
+        <h2>What We Stand For</h2>
+        <p>Our core values shape how we work, how we think, and how we deliver results for our clients every single day.</p>
+      </div>
+      <div class="values-grid">
+        <article class="value-card">
+          <div class="value-num">01</div>
+          <div><h3>Transparency First</h3><p>We believe trust is built through honesty. Clear communication, detailed reporting, and no hidden agendas — ever.</p></div>
+        </article>
+        <article class="value-card">
+          <div class="value-num">02</div>
+          <div><h3>Results Over Vanity</h3><p>Likes and impressions don't pay bills. We focus on metrics that matter: leads, conversions, and revenue growth.</p></div>
+        </article>
+        <article class="value-card">
+          <div class="value-num">03</div>
+          <div><h3>Continuous Innovation</h3><p>Digital marketing evolves fast. We stay ahead of algorithm changes, platform updates, and emerging trends so you don't have to.</p></div>
+        </article>
+        <article class="value-card">
+          <div class="value-num">04</div>
+          <div><h3>Client-First Mindset</h3><p>Your goals are our goals. We're not just a service provider — we're an extension of your team, fully invested in your success.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission Strip -->
+  <section class="section section--grey">
+    <div class="container">
+      <div class="mission-strip">
+        <span class="eyebrow" style="color:var(--sky);">Our Mission</span>
+        <h2>Empowering Pakistani Businesses to Compete Globally</h2>
+        <p>We're on a mission to level the playing field — giving local businesses access to the same sophisticated, data-driven marketing strategies used by the world's leading brands.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-strip">
+        <div class="cta-strip-text">
+          <h2>Let's Build Something Great Together</h2>
+          <p>Ready to partner with a team that genuinely cares about your growth?</p>
+        </div>
+        <div class="cta-strip-btns">
+          <a href="#" onclick="showPage('contact')" class="btn btn-white btn-lg">Get in Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== SERVICES PAGE ============================== -->
+<div class="page" id="page-services">
+  <div class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="#" onclick="showPage('home')">Home</a>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        Services
+      </nav>
+      <h1>Our Digital Marketing Services</h1>
+      <p class="sub">End-to-end digital marketing solutions designed to accelerate your growth and maximize ROI.</p>
+    </div>
+  </div>
+
+  <div style="padding:80px 0;">
+    <div class="container">
+
+      <!-- SEO -->
+      <div class="service-detail">
+        <div class="service-detail-grid">
+          <div class="sd-content">
+            <div class="tag">Search Optimization</div>
+            <div class="sd-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
+            <h2>Search Engine Optimization (SEO)</h2>
+            <p>Dominate Google search results and drive a consistent stream of high-quality organic traffic to your website. Our comprehensive SEO service covers every aspect of search optimization — from the technical foundation of your site to building powerful backlink authority.</p>
+            <ul class="sd-features">
+              <li>On-Page SEO Optimization</li>
+              <li>Technical SEO Audits & Fixes</li>
+              <li>Off-Page Link Building</li>
+              <li>Keyword Research & Mapping</li>
+              <li>Local SEO & Google Maps</li>
+              <li>Core Web Vitals Optimization</li>
+              <li>Schema Markup Implementation</li>
+              <li>Monthly Ranking Reports</li>
+            </ul>
+            <a href="#" onclick="showPage('contact')" class="btn btn-primary">Get SEO Quote
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+          <div class="sd-visual">
+            <svg class="sd-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1E6FFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Meta Ads -->
+      <div class="service-detail">
+        <div class="service-detail-grid reverse">
+          <div class="sd-content">
+            <div class="tag">Social Advertising</div>
+            <div class="sd-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
+            <h2>Meta Ads (Facebook & Instagram)</h2>
+            <p>Reach your perfect customer across Facebook and Instagram with precision-targeted advertising campaigns. We craft compelling ad creatives, build smart audience segments, and continuously optimize for the lowest cost per lead and highest ROAS.</p>
+            <ul class="sd-features">
+              <li>Campaign Strategy & Setup</li>
+              <li>Audience Research & Targeting</li>
+              <li>Ad Creative Design & Copywriting</li>
+              <li>A/B Split Testing</li>
+              <li>Retargeting & Lookalike Audiences</li>
+              <li>Pixel Setup & Event Tracking</li>
+              <li>Lead Generation Campaigns</li>
+              <li>Weekly Optimization & Reports</li>
+            </ul>
+            <a href="#" onclick="showPage('contact')" class="btn btn-primary">Get Meta Ads Quote</a>
+          </div>
+          <div class="sd-visual">
+            <svg class="sd-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1E6FFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Google Ads -->
+      <div class="service-detail">
+        <div class="service-detail-grid">
+          <div class="sd-content">
+            <div class="tag">Paid Search</div>
+            <div class="sd-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></div>
+            <h2>Google Ads Management</h2>
+            <p>Capture high-intent buyers the moment they search for what you offer. Our certified Google Ads specialists build, manage, and optimize Search, Display, and Shopping campaigns that consistently deliver measurable returns on your ad spend.</p>
+            <ul class="sd-features">
+              <li>Google Search Ads</li>
+              <li>Google Display Network</li>
+              <li>Shopping & Performance Max</li>
+              <li>YouTube Advertising</li>
+              <li>Smart Bidding Strategies</li>
+              <li>Conversion Tracking Setup</li>
+              <li>Keyword Negative Lists</li>
+              <li>Monthly ROAS Reports</li>
+            </ul>
+            <a href="#" onclick="showPage('contact')" class="btn btn-primary">Get Google Ads Quote</a>
+          </div>
+          <div class="sd-visual">
+            <svg class="sd-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1E6FFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Marketing -->
+      <div class="service-detail">
+        <div class="service-detail-grid reverse">
+          <div class="sd-content">
+            <div class="tag">Content Strategy</div>
+            <div class="sd-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></div>
+            <h2>Content Marketing</h2>
+            <p>Build authority, earn trust, and attract your ideal customers with a strategic content marketing program. We create SEO-optimized content that ranks, educates, and converts — establishing your brand as the go-to expert in your industry.</p>
+            <ul class="sd-features">
+              <li>Content Strategy & Planning</li>
+              <li>SEO Blog Writing</li>
+              <li>Website Copywriting</li>
+              <li>Video Script Writing</li>
+              <li>Infographic Creation</li>
+              <li>Case Studies & Whitepapers</li>
+              <li>Social Media Content</li>
+              <li>Content Performance Tracking</li>
+            </ul>
+            <a href="#" onclick="showPage('contact')" class="btn btn-primary">Get Content Quote</a>
+          </div>
+          <div class="sd-visual">
+            <svg class="sd-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1E6FFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paid Advertising -->
+      <div class="service-detail">
+        <div class="service-detail-grid">
+          <div class="sd-content">
+            <div class="tag">Multi-Channel Ads</div>
+            <div class="sd-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <h2>Paid Advertising</h2>
+            <p>Scale your growth faster with a coordinated paid advertising strategy spanning multiple channels. From TikTok and YouTube to LinkedIn and Snapchat, we identify the platforms where your audience is most active and build campaigns that maximize your reach and ROI.</p>
+            <ul class="sd-features">
+              <li>Multi-Platform Campaign Strategy</li>
+              <li>TikTok Ads Management</li>
+              <li>YouTube Video Ads</li>
+              <li>LinkedIn Ads for B2B</li>
+              <li>Budget Allocation & Optimization</li>
+              <li>Cross-Channel Attribution</li>
+              <li>Audience Prospecting & Scaling</li>
+              <li>Unified Analytics Dashboard</li>
+            </ul>
+            <a href="#" onclick="showPage('contact')" class="btn btn-primary">Get Paid Ads Quote</a>
+          </div>
+          <div class="sd-visual">
+            <svg class="sd-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1E6FFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Email Marketing -->
+      <div class="service-detail">
+        <div class="service-detail-grid reverse">
+          <div class="sd-content">
+            <div class="tag">Email Automation</div>
+            <div class="sd-icon-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+            <h2>Email Marketing</h2>
+            <p>Turn your email list into a powerful revenue engine. We design, write, and automate email campaigns that nurture leads through the funnel, retain existing customers, and drive repeat purchases — all with meticulous tracking and optimization.</p>
+            <ul class="sd-features">
+              <li>Email Strategy & Planning</li>
+              <li>Welcome & Onboarding Sequences</li>
+              <li>Drip Campaign Automation</li>
+              <li>List Segmentation & Hygiene</li>
+              <li>Promotional Campaign Design</li>
+              <li>Re-engagement Campaigns</li>
+              <li>Deliverability Optimization</li>
+              <li>Open Rate & CTR Reporting</li>
+            </ul>
+            <a href="#" onclick="showPage('contact')" class="btn btn-primary">Get Email Marketing Quote</a>
+          </div>
+          <div class="sd-visual">
+            <svg class="sd-visual-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#1E6FFF" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pricing CTA -->
+      <div class="pricing-strip">
+        <h3>Not Sure Which Service You Need?</h3>
+        <p>Our specialists will audit your current digital presence and recommend the exact services that'll have the greatest impact on your business goals.</p>
+        <a href="#" onclick="showPage('contact')" class="btn btn-primary btn-lg">Get a Free Strategy Call
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== CONTACT PAGE ============================== -->
+<div class="page" id="page-contact">
+  <div class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="#" onclick="showPage('home')">Home</a>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        Contact Us
+      </nav>
+      <h1>Let's Talk About Your Growth</h1>
+      <p class="sub">Get your free digital marketing consultation. No hard sell — just actionable insights for your business.</p>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow">Get In Touch</span>
+          <h2>We'd Love to Hear From You</h2>
+          <p>Whether you're ready to launch a campaign or just exploring your options, our team is here to help. Reach out through any of the channels below.</p>
+
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Email Us</div>
+              <div class="ci-value"><a href="mailto:masabkhansumbal885@gmail.com">masabkhansumbal885@gmail.com</a></div>
+              <div style="font-size:0.8rem;color:var(--grey-text);margin-top:2px;">We reply within 2 business hours</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.99.574 3.847 1.564 5.418L2 22l4.682-1.537A9.954 9.954 0 0 0 12 22c5.522 0 10-4.477 10-10S17.522 2 12 2z"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">WhatsApp</div>
+              <div class="ci-value"><a href="https://wa.me/923700746147" target="_blank" rel="noopener">+92-370-0746-147</a></div>
+              <div style="font-size:0.8rem;color:var(--grey-text);margin-top:2px;">Available Mon–Sat, 9am–7pm PKT</div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ci-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <div class="ci-label">Location</div>
+              <div class="ci-value">Pakistan (Remote-First Agency)</div>
+              <div style="font-size:0.8rem;color:var(--grey-text);margin-top:2px;">Serving clients locally and globally</div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/923700746147?text=Hi%2C%20I%27d%20like%20to%20learn%20more%20about%20your%20digital%20marketing%20services." target="_blank" rel="noopener" class="btn btn-primary" style="margin-top:8px;width:100%;justify-content:center;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" style="width:18px;height:18px;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.99.574 3.847 1.564 5.418L2 22l4.682-1.537A9.954 9.954 0 0 0 12 22c5.522 0 10-4.477 10-10S17.522 2 12 2z"/></svg>
+            Chat on WhatsApp Now
+          </a>
+        </div>
+
+        <div class="contact-form">
+          <h3 style="color:var(--navy);margin-bottom:6px;font-size:1.4rem;">Send Us a Message</h3>
+          <p style="margin-bottom:28px;font-size:0.9rem;">Fill in the form below and we'll get back to you within 2 hours.</p>
+          <div class="form-row">
+            <div class="form-group"><label for="fname">First Name *</label><input type="text" id="fname" placeholder="Ahmed" required></div>
+            <div class="form-group"><label for="lname">Last Name *</label><input type="text" id="lname" placeholder="Khan" required></div>
+          </div>
+          <div class="form-group"><label for="email">Email Address *</label><input type="email" id="email" placeholder="ahmed@yourbusiness.com" required></div>
+          <div class="form-group"><label for="phone">Phone / WhatsApp</label><input type="tel" id="phone" placeholder="+92 300 0000000"></div>
+          <div class="form-group">
+            <label for="service">Service You're Interested In</label>
+            <select id="service">
+              <option value="">Select a service...</option>
+              <option>SEO (Search Engine Optimization)</option>
+              <option>Meta Ads (Facebook & Instagram)</option>
+              <option>Google Ads Management</option>
+              <option>Content Marketing</option>
+              <option>Paid Advertising</option>
+              <option>Email Marketing</option>
+              <option>Full-Service Digital Marketing</option>
+              <option>Not Sure — Need Advice</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="message">Tell Us About Your Business *</label><textarea id="message" placeholder="Briefly describe your business, current marketing challenges, and what you'd like to achieve..."></textarea></div>
+          <button type="button" class="btn btn-primary btn-lg form-submit" onclick="submitForm()">
+            Send My Message
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <p id="form-success" style="display:none;margin-top:16px;color:#22c55e;font-weight:600;text-align:center;">✓ Message sent! We'll be in touch within 2 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--grey">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>Answers to the questions we hear most often from new clients.</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <div class="faq-q" onclick="toggleFaq(this)">How long does it take to see results from SEO?
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+          <div class="faq-a">Most clients begin seeing noticeable improvements in rankings and traffic within 3–4 months. Significant organic growth typically happens in months 6–12. SEO is a long-term investment, but the compounding returns are unmatched by any other channel.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">What is the minimum budget for Google or Meta Ads?
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+          <div class="faq-a">We recommend a minimum ad spend of PKR 30,000–50,000/month for meaningful results, plus our management fee. The right budget depends on your industry, competition, and goals — our team will advise you on the optimal budget during your free consultation.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Do you work with businesses outside Pakistan?
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+          <div class="faq-a">Absolutely. We're a remote-first agency and currently work with clients across Pakistan, UAE, UK, and the US. Our strategies are adaptable to any market, and we have experience running campaigns in multiple currencies and time zones.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">How do you report on campaign performance?
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+          <div class="faq-a">Every client receives a detailed monthly report covering key metrics, campaign performance, insights, and the actions we're taking to improve results. You'll also have access to a live dashboard, and your dedicated account manager is always available for questions.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Is there a contract or can I cancel anytime?
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </div>
+          <div class="faq-a">We offer flexible month-to-month agreements with a 30-day notice period for cancellation. We also offer discounted 3- and 6-month packages for clients who want to commit to a longer growth timeline. No long-term lock-ins unless you choose one.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================== FOOTER ============================== -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" onclick="showPage('home')" class="logo">Apex Digital<span>Hub</span></a>
+        <p>Pakistan's results-driven digital marketing agency. We grow businesses through data-backed SEO, paid advertising, and content strategies.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#" onclick="showPage('home')">Home</a>
+        <a href="#" onclick="showPage('about')">About Us</a>
+        <a href="#" onclick="showPage('services')">Services</a>
+        <a href="#" onclick="showPage('contact')">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="#" onclick="showPage('services')">SEO Services</a>
+        <a href="#" onclick="showPage('services')">Meta Ads</a>
+        <a href="#" onclick="showPage('services')">Google Ads</a>
+        <a href="#" onclick="showPage('services')">Content Marketing</a>
+        <a href="#" onclick="showPage('services')">Email Marketing</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:masabkhansumbal885@gmail.com">masabkhansumbal885@gmail.com</a>
+        <a href="https://wa.me/923700746147" target="_blank" rel="noopener">+92-370-0746-147</a>
+        <a href="https://wa.me/923700746147" target="_blank" rel="noopener">WhatsApp Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Apex Digital Hub. All rights reserved. | Digital Marketing Agency Pakistan</p>
+      <div class="social-links" aria-label="Social media links">
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://wa.me/923700746147" target="_blank" rel="noopener" class="social-link" aria-label="WhatsApp">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.99.574 3.847 1.564 5.418L2 22l4.682-1.537A9.954 9.954 0 0 0 12 22c5.522 0 10-4.477 10-10S17.522 2 12 2z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp FAB -->
+<a href="https://wa.me/923700746147?text=Hi%2C%20I%27d%20like%20to%20discuss%20your%20digital%20marketing%20services." 
+   target="_blank" rel="noopener" class="whatsapp-fab" aria-label="Chat on WhatsApp">
+  <span class="whatsapp-tooltip">Chat with us!</span>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M11.999 2C6.477 2 2 6.477 2 12c0 1.99.574 3.847 1.564 5.418L2 22l4.682-1.537A9.954 9.954 0 0 0 12 22c5.522 0 10-4.477 10-10S17.522 2 12 2z"/></svg>
+</a>
+
+<script>
+  // Page navigation
+  function showPage(page) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + page).classList.add('active');
+    document.querySelectorAll('.nav-links a[id^="nav-"]').forEach(a => a.classList.remove('active'));
+    const navEl = document.getElementById('nav-' + page);
+    if (navEl) navEl.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // Mobile menu
+  function toggleMobile() {
+    const menu = document.getElementById('mobileMenu');
+    menu.classList.toggle('open');
+  }
+
+  // FAQ accordion
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    item.classList.toggle('open');
+  }
+
+  // Form submit simulation
+  function submitForm() {
+    const fname = document.getElementById('fname').value;
+    const email = document.getElementById('email').value;
+    if (!fname || !email) { alert('Please fill in your name and email address.'); return; }
+    document.getElementById('form-success').style.display = 'block';
+    document.querySelector('.form-submit').disabled = true;
+    document.querySelector('.form-submit').textContent = 'Message Sent ✓';
+  }
+
+  // Responsive stats grid
+  function adjustStatsGrid() {
+    const row = document.querySelector('.stats-row');
+    if (row) {
+      if (window.innerWidth <= 768) {
+        row.style.gridTemplateColumns = 'repeat(2, 1fr)';
+      } else {
+        row.style.gridTemplateColumns = 'repeat(4, 1fr)';
+      }
+    }
+  }
+  window.addEventListener('resize', adjustStatsGrid);
+  adjustStatsGrid();
+</script>
 </body>
 </html>
